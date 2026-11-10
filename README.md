@@ -4,10 +4,10 @@ I'm **Amnesia**, a ? developer
 
 - From Russia
 - User NixOS
-- Currently learning **Elixir, Lisp**
+- Currently learning **Go**
 - Also exploring: Nix, Haskell
 - DevOps: Ansible/Terraform, Kubernetes, Docker, CI/CD
-- Favorite programming language: Elixir 💜
+- Favorite programming language: ?
 ---
 
 ## Tech Stack
@@ -16,11 +16,13 @@ I'm **Amnesia**, a ? developer
 
 *Priority:*
 
-![Haskell](https://img.shields.io/badge/Haskell-%235e5086.svg?style=for-the-badge&logo=haskell&logoColor=white) ![Elixir](https://img.shields.io/badge/elixir-%234B275F.svg?style=for-the-badge&logo=elixir&logoColor=white) ![Nix](https://img.shields.io/badge/NIX-5277C3.svg?style=for-the-badge&logo=NixOS&logoColor=white)
+![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
 
 *Secondary:*
 
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
+![Haskell](https://img.shields.io/badge/Haskell-%235e5086.svg?style=for-the-badge&logo=haskell&logoColor=white) ![Elixir](https://img.shields.io/badge/elixir-%234B275F.svg?style=for-the-badge&logo=elixir&logoColor=white) ![Nix](https://img.shields.io/badge/NIX-5277C3.svg?style=for-the-badge&logo=NixOS&logoColor=white)
+
+
 
 #### DevOps:
 
@@ -29,8 +31,6 @@ I'm **Amnesia**, a ? developer
 ## Pet Projects
 
 - **[go-monitor](https://github.com/Amnez3a/go-monitor)** - a server health monitoring tool written in Go, with a Docker-focused fork
-- **PYfetch** - my own FastFetch-like system info tool, written in Python
-- **PYdotf** _(archived)_ - a dotfile manager, superseded by home-manager
 
 ---
 
