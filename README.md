@@ -2,7 +2,7 @@
 
 I'm **Amnesia**, a ? developer
 
-Currently studying: C, Nix, Bash, Docker, CI/CD
+Currently studying: C, Nix, Bash, Docker, Linux
 
 Planning to study: Zig, Rust, Go, Haskell, Python, k8s, kafka
 
