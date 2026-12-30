@@ -1,6 +1,6 @@
 # Hello
 
-I'm **Amnesia**, a ? developer
+I'm **amnes0a**, a ? developer
 
 Currently studying: C, Nix, Bash, Docker, Linux
 
